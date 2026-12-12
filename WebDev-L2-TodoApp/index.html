@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>My To-Do List</h1>
+    <p class="subtitle">Add, complete, edit and delete tasks, with optional reminders.</p>
+
+    <form id="task-form" class="task-form" autocomplete="off">
+      <input id="task-input" type="text" placeholder="What needs to be done?" maxlength="120" aria-label="New task">
+      <input id="due-input" type="datetime-local" aria-label="Reminder time (optional)">
+      <button type="submit" class="btn add-btn">Add Task</button>
+    </form>
+    <p id="form-error" class="form-error" hidden></p>
+
+    <div class="reminder-bar">
+      <button id="enable-btn" type="button" class="btn enable-btn">🔔 Enable reminders</button>
+      <span id="notify-status" class="notify-status"></span>
+      <label class="sound-toggle">
+        <input type="checkbox" id="sound-toggle"> 🔊 Alarm sound
+      </label>
+    </div>
+
+    <div id="alarm-banner" class="alarm-banner" hidden></div>
+
+    <section class="list-section">
+      <div class="list-header">
+        <h2>Pending Tasks</h2>
+        <span id="pending-count" class="count">0 pending</span>
+      </div>
+      <ul id="pending-list" class="task-list"></ul>
+      <p id="pending-empty" class="empty">🎉 Nothing pending. Add a task above!</p>
+    </section>
+
+    <section class="list-section">
+      <div class="list-header">
+        <h2>Completed Tasks</h2>
+        <span id="completed-count" class="count done-count">0 completed</span>
+      </div>
+      <ul id="completed-list" class="task-list"></ul>
+      <p id="completed-empty" class="empty">No completed tasks yet. You've got this!</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
