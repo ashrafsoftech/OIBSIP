@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create account</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="auth-card">
+    <h1>Create your account</h1>
+    <p class="subtitle">It only takes a moment.</p>
+
+    <div id="message" class="message" role="alert" hidden></div>
+
+    <form id="register-form" novalidate>
+      <label for="name">Full name</label>
+      <input id="name" type="text" autocomplete="name" placeholder="Your name" maxlength="60">
+
+      <label for="email">Email</label>
+      <input id="email" type="email" autocomplete="email" placeholder="you@example.com">
+
+      <label for="password">Password</label>
+      <div class="password-wrap">
+        <input id="password" type="password" autocomplete="new-password" placeholder="Create a password">
+        <button type="button" id="toggle-password" class="toggle">Show</button>
+      </div>
+
+      <ul class="rules">
+        <li id="rule-length">At least 8 characters</li>
+        <li id="rule-number">At least 1 number</li>
+      </ul>
+
+      <label for="confirm">Confirm password</label>
+      <input id="confirm" type="password" autocomplete="new-password" placeholder="Repeat the password">
+
+      <button type="submit" class="btn">Register</button>
+    </form>
+
+    <p class="switch">Already have an account? <a href="index.html">Log in</a></p>
+  </main>
+
+  <script src="auth.js"></script>
+  <script src="register.js"></script>
+</body>
+</html>

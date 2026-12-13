@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="dashboard" class="auth-card wide" hidden>
+    <h1>Hello, <span id="user-name"></span> 👋</h1>
+    <p class="subtitle">You are logged in. This page is only visible to signed-in users.</p>
+
+    <div class="info-grid">
+      <div class="info-box">
+        <span class="info-label">EMAIL</span>
+        <span id="user-email" class="info-value"></span>
+      </div>
+      <div class="info-box">
+        <span class="info-label">MEMBER SINCE</span>
+        <span id="member-since" class="info-value"></span>
+      </div>
+      <div class="info-box">
+        <span class="info-label">THIS SESSION STARTED</span>
+        <span id="session-start" class="info-value"></span>
+      </div>
+    </div>
+
+    <button id="logout-btn" type="button" class="btn danger">Log out</button>
+  </main>
+
+  <script src="auth.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

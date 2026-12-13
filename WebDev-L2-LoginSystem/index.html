@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="auth-card">
+    <h1>Welcome back</h1>
+    <p class="subtitle">Log in to open your dashboard.</p>
+
+    <div id="message" class="message" role="alert" hidden></div>
+
+    <form id="login-form" novalidate>
+      <label for="email">Email</label>
+      <input id="email" type="email" autocomplete="email" placeholder="you@example.com">
+
+      <label for="password">Password</label>
+      <div class="password-wrap">
+        <input id="password" type="password" autocomplete="current-password" placeholder="Your password">
+        <button type="button" id="toggle-password" class="toggle">Show</button>
+      </div>
+
+      <button type="submit" class="btn">Log in</button>
+    </form>
+
+    <p class="switch">New here? <a href="register.html">Create an account</a></p>
+  </main>
+
+  <script src="auth.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>
